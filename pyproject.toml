@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-eval-lite"
+version = "0.1.0"
+description = "A minimal, reproducible evaluation toolkit for multimodal QA tasks"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Alina Lopez"}]
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+vlm-eval-lite = "vlm_eval_lite.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
