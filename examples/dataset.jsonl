@@ -1,0 +1,3 @@
+{"id":"q1","image":"images/traffic.jpg","question":"What is the dominant color of the traffic light?","answer":"green"}
+{"id":"q2","image":"images/xray.png","question":"Does this x-ray mention pleural effusion?","answer":"no"}
+{"id":"q3","image":"images/chart.png","question":"What trend is shown in the line chart?","answer":"upward"}
